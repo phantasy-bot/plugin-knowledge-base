@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-knowledge-base",
+  "version": "2.0.0",
+  "description": "Knowledge-base ingestion and retrieval plugin for Phantasy companions.",
+  "displayName": "Knowledge Base",
+  "workspace": "character",
+  "extensionKind": "capability",
+  "adminSurface": {
+    "tabId": "knowledge-base",
+    "label": "Knowledge Base",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "knowledge",
+      "documents",
+      "retrieval",
+      "memory"
+    ]
+  }
+}
